@@ -1,10 +1,10 @@
-# 🛍️ Ezyora API — Enhanced E-Commerce Backend
+#  Ezyora API — Enhanced E-Commerce Backend
 
 A production-ready e-commerce REST API built with Node.js, Express, and MongoDB.
 
 
 
-## 📁 Project Structure
+## Project Structure
 
 ```
 ezyora/
@@ -36,9 +36,9 @@ ezyora/
         ├── product/                  # Products CRUD + search
         ├── order-details/            # Shopping cart
         ├── order/                    # Orders + Khalti payment
-        ├── review/                   # ⭐ NEW: Product reviews & ratings
-        ├── wishlist/                 # ❤️ NEW: User wishlist
-        ├── stats/                    # 📊 NEW: Admin dashboard stats
+        ├── review/                   #  NEW: Product reviews & ratings
+        ├── wishlist/                 #  NEW: User wishlist
+        ├── stats/                    #  NEW: Admin dashboard stats
         └── users/                    # Admin user management
 ```
 
@@ -52,7 +52,7 @@ npm run dev
 npm start
 ```
 
-## 🔌 API Reference
+## API Reference
 
 ### Auth `/api/v1/auth`
 | Method | Route | Description | Auth |
@@ -97,7 +97,7 @@ npm start
 | GET | `/:id` | Get order | ✅ |
 | PATCH | `/:id/status` | Update status | Admin |
 
-### Reviews `/api/v1/review` ⭐ NEW
+### Reviews `/api/v1/review`  NEW
 | Method | Route | Description | Auth |
 |--------|-------|-------------|------|
 | GET | `/product/:productId` | Get product reviews | ❌ |
@@ -107,14 +107,14 @@ npm start
 | DELETE | `/:id` | Delete review | ✅ |
 | PATCH | `/:id/helpful` | Mark helpful | ✅ |
 
-### Wishlist `/api/v1/wishlist` ❤️ NEW
+### Wishlist `/api/v1/wishlist`  NEW
 | Method | Route | Description | Auth |
 |--------|-------|-------------|------|
 | GET | `/` | Get wishlist | ✅ |
 | POST | `/:productId` | Toggle product | ✅ |
 | DELETE | `/` | Clear wishlist | ✅ |
 
-### Stats `/api/v1/stats` 📊 NEW
+### Stats `/api/v1/stats`  NEW
 | Method | Route | Description | Auth |
 |--------|-------|-------------|------|
 | GET | `/` | Dashboard stats | Admin |
